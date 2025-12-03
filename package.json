@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "firebase": "^12.6.0",
+    "pdf-parse-new": "^2.0.0"
+  }
+}
